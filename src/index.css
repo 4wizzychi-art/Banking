@@ -1,13 +1,173 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.nav-link{
+  color: #808081;
+  font-family: "Poppins", sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+@media (min-width: 992px) {
+  
+  .features-dropdown {
+    position: relative;
+  }
+
+
+  .features-dropdown .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 210px;
+    padding: 10px 0;
+    background-color: #fff;
+
+    display: block; 
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease,
+      visibility 0.25s ease;
+
+    border-radius: 12px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+    z-index: 9999;
+  }
+
+  .features-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .features-dropdown .dropdown-item {
+    transition: padding-left 0.2s ease, background-color 0.2s ease;
+  }
+  
+  .features-dropdown .dropdown-item:hover {
+    padding-left: 20px;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .features-dropdown .dropdown-menu {
+    display: none ;
+  }
+}
+.navbar-collapse {
+  overflow: visible ;
+}
+
+  .collapse{
+
+    gap:150px;
+  }
+.qr-para{
+   font-family: "Poppins", sans-serif;
+   font-size: 8px;
+}
+.ios-branch{
+  font-size: 48px;
+  font-weight: 600;
+  
+}
+.vid-bg{
+    background-image: url(../../banking/src/img/Mask\ group.png);
+      background-size: cover;
+        background-position: center;
+        height: 400px;
+        width: 100%;
+        max-width:692px;
+        overflow: hidden;
+}
+.vid-p{
+     font-family: "Poppins", sans-serif;
+font-weight: 600;
+
+font-size: 48px;
+
+line-height: 50px;
+letter-spacing: 0%;
+
+}
+.signup-p{
+       font-family: "Poppins", sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 30px;
+line-height: 30px;
+letter-spacing: 0%;
+
+}
+.signup-p2{
+       font-family: "Poppins", sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 20px;
+letter-spacing: 0%;
+
+}
+.flower{
+background-image: url("../../banking/src/img/Symbols.png");
+height: 168px;
+background-repeat: no-repeat;
+background-position: right;
+}
+.story-p{
+       font-family: "Poppins", sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 25px;
+letter-spacing: 0%;
+
+}
+
+.savings-box{
+  background-color: #ffffffa9;
+  border-radius: 10px;
+  padding: 40px;
+box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+
+opacity: 1;
+border-radius: 20px;
+
+}
+
+.form-pt-1{
+  background-image: url("../src/img/form-img.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.option1{
+  font-family: "Poppins", sans-serif;
+  transition: 0.4s ease-in-out;
+}
+.option1:hover{
+  background-color: #1C9FF3;
+    transition: 0.4s ease-in-out;
+
+}
+.my-input::placeholder {
+color: #00000026;
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 768px) {
+.vid-frame{
+  display: none;
+}  
+.savings-flower{
+  display: none;
+}
+.head-img{
+  display: none;
+}
+
 }
